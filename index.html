@@ -177,9 +177,9 @@
     .hero-bg {
       position: absolute;
       inset: 0;
-      background-image: url('images/hero-bg.png');
+      background-image: url('images/official-bg.png');
       background-size: cover;
-      background-position: center;
+      background-position: top center;
       background-repeat: no-repeat;
       z-index: 0;
     }
@@ -190,16 +190,17 @@
       inset: 0;
       background: linear-gradient(
         to bottom,
-        rgba(6,0,8,0.55) 0%,
-        rgba(6,0,8,0.3) 40%,
-        rgba(6,0,8,0.85) 100%
+        rgba(6,0,8,0.15) 0%,
+        rgba(6,0,8,0.1) 35%,
+        rgba(6,0,8,0.75) 70%,
+        rgba(6,0,8,0.97) 100%
       );
     }
 
     .hero-content {
       position: relative;
       z-index: 2;
-      padding: 120px 20px 60px;
+      padding: 55vh 20px 60px;
       max-width: 900px;
       margin: 0 auto;
     }
@@ -471,6 +472,21 @@
       text-transform: uppercase;
       color: var(--text-muted);
       margin-top: 4px;
+    }
+
+    .official-art-panel {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--glass-border);
+      box-shadow: 0 0 50px rgba(255,80,0,0.2);
+      margin-bottom: 24px;
+    }
+
+    .official-art-panel img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
     }
 
     .streamer-card {
@@ -1123,14 +1139,14 @@
   <section id="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
-      <img src="images/logo.png" alt="The Spicy Seeds" class="hero-logo" />
-      <p class="hero-tagline">&#127798; Official Gaming Community</p>
-      <h1 class="hero-title">The Spicy<br>Seeds</h1>
-      <p class="hero-sub">TheHighJalapeno</p>
+      <p class="hero-tagline">&#127798; Official Gaming Community &bull; GTA 5 Grand RP</p>
+      <p class="hero-sub">HOSTED BY</p>
+      <h1 class="hero-title">TheHigh<br>Jalapeno</h1>
       <p class="hero-desc">
         Welcome to the <span>hottest</span> gaming family on the internet.
         We run with the Spicy Seeds in <span>GTA 5 Grand RP</span>, stream live on Twitch,
         and keep it blazing on TikTok &amp; Instagram.
+        The streets are hot — <span>you ready?</span>
       </p>
       <div class="hero-buttons">
         <a href="https://discord.gg/t4amFvYjS" target="_blank" class="btn btn-discord">
@@ -1185,8 +1201,12 @@
           </div>
         </div>
 
+        <div>
+          <div class="official-art-panel reveal reveal-delay-1">
+            <img src="images/official-bg.png" alt="The Spicy Seeds Official Artwork" />
+          </div>
         <div class="streamer-card reveal reveal-delay-2">
-          <div class="streamer-avatar">🌶️</div>
+          <img src="images/logo.png" alt="Spicy Seeds Logo" style="width:90px;height:90px;object-fit:cover;border-radius:50%;border:3px solid var(--fire-orange);box-shadow:0 0 25px var(--fire-red);margin-bottom:20px;" />
           <div class="streamer-name-card">TheHighJalapeno</div>
           <div class="live-badge">
             <div class="live-dot"></div>
@@ -1226,6 +1246,7 @@
               <i class="fas fa-arrow-right arrow"></i>
             </a>
           </div>
+        </div>
         </div>
       </div>
     </div>
